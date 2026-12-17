@@ -5,10 +5,10 @@ int main()
 {
     int num1, num2, result;
 
-    cout << "Enter 1st number: ";
+    cout << "Enter first number: ";
     cin >> num1;
 
-    cout << "Enter 2nd number: ";
+    cout << "Enter sevond number: ";
     cin >> num2;
 
     result = num1 * num2;
